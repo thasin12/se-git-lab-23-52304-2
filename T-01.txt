@@ -1,0 +1,14 @@
+**T-01: Admin Login**
+
+**User Story:**
+
+As a System Administrator,  
+I want to log in to the admin account,  
+So that I can securely access and manage the platform.
+
+**Acceptance Criteria:**
+
+1. The administrator can enter an email and password.
+2. The system validates the login credentials.
+3. Valid credentials allow access to the admin dashboard.
+4. Invalid credentials display an error message.
