@@ -1,0 +1,14 @@
+**T-02: Employer Registration Approval**
+
+**User Story:**
+
+As an HR Supervisor,  
+I want to approve employer registrations,  
+So that only verified employers can use the platform.
+
+**Acceptance Criteria:**
+
+1. The HR Supervisor can view pending employer registrations.
+2. The HR Supervisor can approve or reject a registration.
+3. The system updates the registration status.
+4. The employer receives the approval or rejection status.
